@@ -1,0 +1,49 @@
+---
+title: "Untitled"
+format: html
+---
+
+## Quarto
+
+Quarto enables you to weave together content and executable code into a finished document. To learn more about Quarto see.
+
+### Greetings
+
+-   unoredered list
+-   typeee list
+
+1.  ordered list
+2.  typeeee
+
+[This is linked text](https://www.youtube.com/)
+
+## Running Code
+
+When you click the **Render** button a document will be generated that includes both content and the output of embedded code. You can embed code like this:
+
+```{r, echo=FALSE}
+1 + 1
+```
+
+You can add options to executable code like this
+
+```{r}
+#| echo: false
+2 * 2
+```
+
+The `echo: false` option disables the printing of code (only output is displayed).
+
+```{r}
+library(here)
+```
+
+
+```{r}
+library(usethis)
+```
+
+```{r}
+library(usethis)
+```
+
